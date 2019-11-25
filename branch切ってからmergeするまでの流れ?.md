@@ -9,6 +9,7 @@ git add -A
 git commit -m "メッセージ"
 git push origin ブランチ名
 ```
+_**(注)ファイルを書き換えたりするときは,今いるブランチを必ずチェック!!**_
 - githubのサイトに行ってPull requestsを作成する
 - もう一人にレビューをお願いする
 - レビューが終わってapproveされたらMerge pull requestを押してmasterにマージする
@@ -26,5 +27,4 @@ git merge master #マスターの内容をブランチに統合する
 git add -A
 git commit -m "メッセージ"
 ```
-
 
